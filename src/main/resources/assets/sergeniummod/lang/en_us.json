@@ -1,0 +1,23 @@
+{
+  "item.sergeniummod.adamantium_pickaxe": "Adamantium Pickaxe",
+  "item.sergeniummod.adamantium_pickaxe.desc": "§7Mines in a 3x3 area§r",
+  "item.sergeniummod.adamantium_pickaxe.desc2": "§7Hold §eSHIFT §7for more info§r",
+  "item.sergeniummod.adamantium_pickaxe.desc3": "§6Ability: §bArea Mining§r",
+  "item.sergeniummod.adamantium_pickaxe.desc4": "§8• Mines 3x3 blocks in the direction you're facing§r",
+  "item.sergeniummod.adamantium_pickaxe.desc5": "§8• Sneak to mine single blocks normally§r",
+  "item.sergeniummod.adamantium_pickaxe.desc6": "§8• Uses durability for each broken block§r",
+  "item.sergeniummod.adamantium_sword": "Adamantium Sword",
+  "item.sergeniummod.adamantium_shovel": "Adamantium Shovel",
+  "item.sergeniummod.adamantium_axe": "Adamantium Axe",
+  "item.sergeniummod.adamantium_hoe": "Adamantium Hoe",
+  "item.sergeniummod.adamantium_helmet": "Adamantium Helmet",
+  "item.sergeniummod.adamantium_chestplate": "Adamantium Chestplate",
+  "item.sergeniummod.adamantium_leggings": "Adamantium Leggings",
+  "item.sergeniummod.adamantium_boots": "Adamantium Boots",
+  "item.sergeniummod.adamantium_ingot": "Adamantium Ingot",
+  "item.sergeniummod.raw_adamantium": "Raw Adamantium",
+  "block.sergeniummod.adamantium_ore": "Adamantium Ore",
+  "block.sergeniummod.adamantium_block": "Adamantium Block",
+  "block.sergeniummod.raw_adamantium_block": "Raw Adamantium Block",
+  "itemGroup.sergeniummod": "Sergenium Mod"
+}

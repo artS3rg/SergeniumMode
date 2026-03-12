@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "sergeniummod:adamantium_ore",
+    "sergeniummod:adamantium_block",
+    "sergeniummod:raw_adamantium_block"
+  ]
+}

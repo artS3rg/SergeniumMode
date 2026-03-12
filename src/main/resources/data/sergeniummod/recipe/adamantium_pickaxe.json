@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ITI",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "I": {
+      "item": "sergeniummod:adamantium_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "sergeniummod:adamantium_pickaxe",
+    "count": 1
+  }
+}

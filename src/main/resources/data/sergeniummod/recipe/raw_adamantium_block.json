@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "sergeniummod:raw_adamantium"
+    }
+  },
+  "result": {
+    "id": "sergeniummod:raw_adamantium_block",
+    "count": 1
+  }
+}

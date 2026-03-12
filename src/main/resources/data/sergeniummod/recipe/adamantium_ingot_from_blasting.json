@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "sergeniummod:raw_adamantium"
+  },
+  "result": {
+    "id": "sergeniummod:adamantium_ingot",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cooking_time": 100
+}
